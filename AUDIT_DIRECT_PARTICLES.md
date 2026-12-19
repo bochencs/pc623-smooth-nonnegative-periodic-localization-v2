@@ -1,0 +1,9 @@
+# Independent check of the direct construction for PC-623
+
+19 December 2026 UTC. I checked [EXPLICIT](EXPLICIT.md) against the [original problem](problem.json). The direct map gives the claimed analytic example. This check does not cover a Lean formalization.
+
+* **Transport.** For $N=192$ the two profiles have disjoint interiors and vanish to every order at the contacts. Hence $DD_{ty}=D_tD_y$ everywhere, even when a scalar time factor vanishes. Differentiation of (1) gives $\Phi_y=D_t/2+(D_yD_t+DD_{ty})/4=JD_t/2$. The Jacobian lies between $1-88/N$ and $1+88/N$. Thus $A^2J=f^2$ is exactly the pushforward along $2S_r=D_t$.
+* **Equation.** Applying $J^{-1}\partial_y$ twice to $fJ^{-1/2}$ gives the coefficients $1,-2,-1/2,5/4$ in the first line of (2). The fixed-radius derivative is $S_t=\Phi_t-D_t^2/2$. Its quadratic contribution cancels $-S_r^2$ after the derivative of $D D_t/4$ in $\Phi$. The free exterior sign is also correct.
+* **Positivity.** Within the core, $\int_y^\infty D_{tt}=8a(y-R)-12(2a^2-1)$. In the potential the final product term contributes $+16a^2$, giving $(y-R+2a)^2+4$ before the image correction, which is at most two. The stated buffer lower bound at $N=192$ evaluates exactly to $1633000141/221184>7300$. The interpolation keeps $p'+p^2\ge1$ by the nonnegative sign of $-(p_0+1)\theta'$. Both profiles have total integral zero, so the phase is unmodified on the stationary inner and outer regions. Smooth even extension at the origin and compact support through $32N+1=6145$ follow.
+* **Angular generalization.** With $b^2=64M$ the core correction to $(y-R)^2$ is $(b/2)a(y-R)+4Ma^2+6M$ before subtracting $\lambda$ and the centrifugal contribution. The square and $O(N^{-3})$ difference in §4 follow. The free exterior, regularity at zero and orthogonality argument for the harmonics from [MULTIPLICITY](MULTIPLICITY.md) apply unchanged.
+

@@ -1,0 +1,8 @@
+PASS phase gradient
+PASS continuity in physical radius
+PASS imaginary residual
+PASS real residual
+PASS core and angular square
+PASS fixed physical center
+PASS profiles, monotonicity, cutoff error, exact buffer lower bound 1633000141/221184
+PASS support radius and start of slope comparison

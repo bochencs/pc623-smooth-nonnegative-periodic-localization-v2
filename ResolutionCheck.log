@@ -1,0 +1,4 @@
+'exists_uniformly_tight_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+exists_uniformly_tight_orbit : ExistsUniformlyTightOrbit
+def ExistsUniformlyTightOrbit : Prop :=
+∃ V ψ₀ ψ, IsAdmissiblePotential V ∧ ‖ψ₀‖ = 1 ∧ IsSchrodingerEvolution V ψ₀ ψ ∧ IsUniformlyTight ψ

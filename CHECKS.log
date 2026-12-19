@@ -1,0 +1,17 @@
+2026-12-19T14:07:24.885578+00:00 3.12.13 sympy 1.14.0
+identity radial Schrödinger OK
+identity mass OK
+identity curvature OK
+identity retracing OK
+identity square OK
+identity Gaussian difference OK
+identity angular reduction OK
+identity angular reference OK
+identity exterior integral OK
+identity exterior reduction OK
+F derivative 0 upper bound 307
+F derivative 1 upper bound 3377/32768
+F derivative 2 upper bound 37147/1073741824
+F derivative 3 upper bound 408617/35184372088832
+V buffer lower bound 265596497/4
+exact checks passed

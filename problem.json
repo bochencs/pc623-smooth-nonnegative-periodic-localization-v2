@@ -1,0 +1,24 @@
+{
+  "id": "PC-000623",
+  "title": "Uniform Schrödinger localization in a nonnegative time-dependent potential",
+  "statement": "Can a nonnegative time-dependent potential confine a quantum wave indefinitely in three dimensions? Seek a real nonnegative smooth V(t,x) on t≥0 and x∈ℝ³, with every space–time derivative including order zero bounded and with its spatial support in one fixed ball at all times. For initial data ψ₀∈L² of norm one, evolve i∂_tψ=(−Δ+V)ψ. Is there a choice of V and ψ₀ for which the entire orbit is spatially tight, namely lim_{L→∞} sup_{t≥0}∫_{|x|>L}|ψ(t,x)|²dx=0? Equivalently, for every mass tolerance one ball must contain all but that tolerance of the wave at every time.",
+  "sources": [
+    {
+      "year": 2024,
+      "url": "https://app.icerm.brown.edu/assets/490/7834/7834_4682_Soffer_082020241530_Slides.pdf",
+      "role": "posed"
+    },
+    {
+      "venue": "Advances in Continuous and Discrete Models",
+      "year": 2024,
+      "url": "https://link.springer.com/content/pdf/10.1186/s13662-024-03831-6.pdf?error=cookies_not_supported&code=b7469368-2260-4368-a39e-c1d04cc370bf",
+      "role": "posed"
+    },
+    {
+      "title": "AIM/problems/445-positive-time-dependent-potential-localization.md at main · MColbrook/AIM · GitHub",
+      "year": 2026,
+      "url": "https://github.com/MColbrook/AIM/blob/main/problems/445-positive-time-dependent-potential-localization.md",
+      "role": "restated as open"
+    }
+  ]
+}

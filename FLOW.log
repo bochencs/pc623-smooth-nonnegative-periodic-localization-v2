@@ -1,0 +1,6 @@
+2026-12-19T14:07:25.912931+00:00 numpy 2.5.5 scipy 1.18.1
+N 256 samples 1337 min V 4.0 min V buffer 71724.1738254635
+roundtrip 6.821210263296962e-13 Jacobian product drift 1.765254609153999e-14 logarithmic PDE scaled residual 3.915559577111022e-09
+N 1024 samples 1337 min V 4.0 min V buffer 3557627.3544612015
+roundtrip 1.3642420526593924e-12 Jacobian product drift 2.7200464103316335e-14 logarithmic PDE scaled residual 5.062049437486571e-10
+finite diagnostics passed
